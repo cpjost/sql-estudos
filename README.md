@@ -22,6 +22,12 @@ Repositório com exercícios práticos de SQL utilizando o dataset Olist (e-comm
 - Média de descrição por categoria
 - Categorias com maior volume de produtos
 
+ ## Insights encontrados
+
+- Categorias como **beleza_saude** possuem descrições mais completas, indicando maior maturidade dos vendedores.
+- Algumas categorias apresentam descrições muito curtas, sugerindo baixa qualidade de cadastro.
+- Pagamentos via cartão de crédito representam a maior parte do volume financeiro.
+
 ##  Dataset
 
 O dataset não está incluído devido ao tamanho.
