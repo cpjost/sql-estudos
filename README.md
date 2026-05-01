@@ -4,7 +4,7 @@ Repositório com exercícios práticos de SQL utilizando o dataset Olist (e-comm
 
 ##  Habilidades desenvolvidas
 
-- SELECT, WHERE, ORDER BY
+- SELECT, WHERE, ORDER BY, HAVING
 - GROUP BY e funções agregadas (SUM, AVG, MAX, MIN)
 - Análise por categoria de produto
 - Tratamento de dados nulos
